@@ -67,7 +67,7 @@ export default function RagChat() {
 
       try {
         const res = await fetch(
-          "https://rag-api-production-4ec9.up.railway.app/ingest-pdf",
+          "https://ragchatapi-production.up.railway.app//ingest-pdf",
           { method: "POST", body: formData }
         );
         if (!res.ok) throw new Error("File upload failed");
@@ -112,7 +112,7 @@ export default function RagChat() {
 
     try {
       const res = await fetch(
-        "https://rag-api-production-4ec9.up.railway.app/query",
+        "https://ragchatapi-production.up.railway.app//query",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
